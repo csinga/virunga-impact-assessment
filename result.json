@@ -1,0 +1,44 @@
+{
+  "assessed_ha": 4.0,
+  "unknown_ha": 0.0,
+  "by_reason_ha": {
+    "habitat": 3.0,
+    "slope": 1.0,
+    "prior_loss": 1.0
+  },
+  "union_ha": 3.0,
+  "cells": [
+    {
+      "row": 0,
+      "col": 0,
+      "habitat": "forest",
+      "reasons": [
+        "habitat",
+        "slope",
+        "prior_loss"
+      ]
+    },
+    {
+      "row": 0,
+      "col": 1,
+      "habitat": "wetland",
+      "reasons": [
+        "habitat"
+      ]
+    },
+    {
+      "row": 0,
+      "col": 2,
+      "habitat": "town",
+      "reasons": []
+    },
+    {
+      "row": 1,
+      "col": 1,
+      "habitat": "forest",
+      "reasons": [
+        "habitat"
+      ]
+    }
+  ]
+}
